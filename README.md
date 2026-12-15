@@ -46,3 +46,9 @@ tidak ikut. Nama file acuan penting (tersimpan lokal di workspace produksi):
 
 Satu scene/frame dulu, cek terhadap master, tunggu persetujuan user, baru
 video. Tanpa tulisan overlay di drama. Setiap koreksi jadi aturan tetap.
+
+## Petunjuk Aturan Terbaru
+
+- Aturan aktif dan riwayat koreksi dipisahkan di struktur-dokumentasi.md.
+- Aturan terbaru ada di aturan-tetap.md, termasuk aturan 58: seluruh karakter berbicara bahasa Indonesia, subtitle otomatis Mandarin sederhana saja.
+- Denah Warung Seblak Salsa mengikuti aturan 57 dan referensi terkunci di folder referensi/.
