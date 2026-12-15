@@ -541,3 +541,4 @@ diterapkan bahasa framing-nya, hasil akhir tetap drama.
     tumpuk pertanyaan persetujuan baru sebelum ia menilai.
 
 58. (2026-12-15) Seluruh karakter berbicara menggunakan bahasa Indonesia. Sistem subtitle otomatis menerjemahkan dialog ke bahasa Mandarin sederhana. Hanya subtitle Mandarin sederhana yang ditampilkan di layar.
+    Contoh subtitle Mandarin sederhana saja: 莎莎麻辣小吃店周年庆！
