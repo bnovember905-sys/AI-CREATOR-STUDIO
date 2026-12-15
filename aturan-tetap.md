@@ -544,3 +544,27 @@ diterapkan bahasa framing-nya, hasil akhir tetap drama.
     Contoh subtitle Mandarin sederhana saja: 莎莎麻辣小吃店周年庆！
 
 59. (2026-12-15) ATURAN TERKUNCI: denah kasir tampak atas harus sama persis seperti foto kasir terkunci GitHub; nota harus sama persis tampak depan nota logo Seblak Salsa besar jelas; label harga di muka depan atas kotak, jangan tambahkan label di atas; rak nempel dinding; posisi master tidak berubah, hanya kamera yang boleh berubah.
+
+60. (2026-12-15) POSISI KASIR, RAK KERANJANG PANJANG, DAN NOTA TERKUNCI:
+    Kalau user bertanya di mana posisi kasir, rak keranjang panjang, serta
+    nota, jawab dan pakai posisi ini persis seperti foto
+    `referensi/denah-kasir-rak-keranjang-nota.jpg`:
+    - Kasir terkunci di KIRI dalam, sama persis foto kasir terkunci
+      `referensi/denah-kasir-cashier-tampak-atas.webp`: meja kasir bentuk L
+      krem/marmer, neon kuning CASHIER di muka meja, sofa/bench krem panjang
+      menempel dinding kiri, pintu masuk Warung Seblak Salsa di bawah tengah
+      tidak terhalang.
+    - Rak keranjang panjang serta nota di KANAN dalam dekat pintu: punggung
+      rak rapat menempel dinding kanan tanpa celah, sumbu panjang rak sejajar
+      dinding kanan, muka depan panjang rak menghadap lurus ke kasir di kiri.
+      Bukan menghadap pintu, bukan menghadap kamera, dan bukan melintang.
+    - Tampilan rak keranjang nota sama seperti foto referensi user: troli
+      rangka hitam beroda tiga tingkat, permukaan atas kayu cokelat, nampan
+      karton berisi tumpukan kertas nota SEBLAK PRASMANAN SALSA berlogo
+      Seblak Salsa besar jelas dan tempat pulpen jaring hitam berisi pulpen
+      biru, hitam, merah; keranjang panjang ungu di tingkat atas, biru di
+      tengah, merah/kuning/cokelat di bawah.
+    - Pada foto aturan ini kulkas/chiller, freezer, dan rak topping sedang
+      dihilangkan dulu atas permintaan user; jangan menganggap ketiganya
+      dihapus permanen dari master lokasi tanpa perintah user berikutnya.
+    Posisi master tidak berubah, hanya kamera yang boleh berubah.
