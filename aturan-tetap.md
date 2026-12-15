@@ -539,3 +539,5 @@ diterapkan bahasa framing-nya, hasil akhir tetap drama.
     makan belakang (outdoor depan kosong), ada kasir tambahan di
     luar fasad kiri. Menunggu keputusan user satu-satu; jangan
     tumpuk pertanyaan persetujuan baru sebelum ia menilai.
+
+58. (2026-12-15) Seluruh karakter berbicara menggunakan bahasa Indonesia. Sistem subtitle otomatis menerjemahkan dialog ke bahasa Mandarin sederhana. Hanya subtitle Mandarin sederhana yang ditampilkan di layar.
