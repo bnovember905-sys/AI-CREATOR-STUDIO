@@ -542,3 +542,5 @@ diterapkan bahasa framing-nya, hasil akhir tetap drama.
 
 58. (2026-12-15) Seluruh karakter berbicara menggunakan bahasa Indonesia. Sistem subtitle otomatis menerjemahkan dialog ke bahasa Mandarin sederhana. Hanya subtitle Mandarin sederhana yang ditampilkan di layar.
     Contoh subtitle Mandarin sederhana saja: 莎莎麻辣小吃店周年庆！
+
+59. (2026-12-15) ATURAN TERKUNCI: denah kasir tampak atas harus sama persis seperti foto kasir terkunci GitHub; nota harus sama persis tampak depan nota logo Seblak Salsa besar jelas; label harga di muka depan atas kotak, jangan tambahkan label di atas; rak nempel dinding; posisi master tidak berubah, hanya kamera yang boleh berubah.
