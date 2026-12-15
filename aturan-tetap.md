@@ -548,7 +548,7 @@ diterapkan bahasa framing-nya, hasil akhir tetap drama.
 60. (2026-12-15) POSISI KASIR, RAK KERANJANG PANJANG, DAN NOTA TERKUNCI:
     Kalau user bertanya di mana posisi kasir, rak keranjang panjang, serta
     nota, jawab dan pakai posisi ini persis seperti foto
-    `referensi/denah-kasir-rak-keranjang-nota.jpg`:
+    `referensi/denah-kasir-rak-keranjang-nota.svg`:
     - Kasir terkunci di KIRI dalam, sama persis foto kasir terkunci
       `referensi/denah-kasir-cashier-tampak-atas.webp`: meja kasir bentuk L
       krem/marmer, neon kuning CASHIER di muka meja, sofa/bench krem panjang
