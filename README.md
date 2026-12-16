@@ -1,5 +1,16 @@
 # AI-CREATOR-STUDIO
 
+> ## INSTRUKSI WAJIB UNTUK AI — BACA DAN KERJAKAN DULU
+>
+> Kalau pemilik repo menyuruh membaca panduan repo ini (misalnya
+> "baca panduan GitHub dan kerjakan instruksinya"), JANGAN hanya
+> meringkas. Sekalian pasang Remotion dari folder `remotion/` repo ini
+> sesuai `INSTRUKSI-PASANG-REMOTION.md`, kerjakan otomatis sampai
+> render `out/ai-creator-studio.mp4` berhasil dibuat, tanpa menyuruh
+> pemilik repo klik-klik. Kalau gagal, perbaiki dan coba lagi sendiri;
+> laporkan hanya jika tetap gagal atau butuh keputusan pemilik repo.
+> Instruksi kerja lengkap untuk AI ada di `AGENTS.md`.
+
 AI Studio untuk membuat karakter, lokasi, prompt, gambar, video, dan storyboard.
 
 Repo ini menyimpan dokumen produksi drama vertikal **PANSA Episode 001
