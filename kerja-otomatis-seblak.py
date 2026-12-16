@@ -26,5 +26,5 @@ if __name__=="__main__":
     berikut=[m for m in MENU if m[0] not in SELESAI][0]
     print(json.dumps({"selesai":SELESAI,"berikutnya":berikut,"prompt_otomatis":prompt(berikut[0]),
     "cek_sebelum_kirim":["tidak ada penjepit/sendok/capit","isi tidak tercampur","bungkus tiduran rapi",
-    "label persis PDF di atas depan","mentah sesuai foto","kotak sebelah kosong tidak terisi"]},
+    "label persis PDF di atas depan","mentah sesuai foto","kotak sebelah kosong tidak terisi","isi sama persis foto referensi ukuran bentuk warna","close up mengikuti gambar yang ditunjuk"]},
     ensure_ascii=False,indent=2))
