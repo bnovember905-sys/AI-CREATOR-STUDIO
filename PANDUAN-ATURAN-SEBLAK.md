@@ -63,3 +63,4 @@ Setiap perintah seblak, otomatis tanpa ditanya lagi:
 - Cek label, harga, /bungkus, posisi label, bungkus tiduran, isi sama foto, tidak ada penjepit/sendok/capit/benda lain.
 - Kalau ada satu saja anomali cacat, hasil DITOLAK, perbaiki ulang, jangan dikirim, jangan bilang sudah benar.
 - Pengerjaan ketat otomatis: close up patokan gambar Kerupuk Keong di rak yang ditunjuk Mrs jinyi, besar realistis, label atas depan, bungkus tiduran rapi, isi sama foto, kotak sebelah sesuai rak, tidak anomali cacat.
+- Gabungan pengerjaan otomatis ketat: pakai rak kosong asli sebagai dasar, jangan gambar ulang rak/kotak/label, hanya isi kotak sesuai labelnya. Close up harus sama persis rak kosong aslinya, posisi kotak, kotak atas/bawah/kiri/kanan sesuai rak asli.
