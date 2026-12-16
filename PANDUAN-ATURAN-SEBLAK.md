@@ -56,3 +56,9 @@ Setiap perintah seblak, otomatis tanpa ditanya lagi:
 - Close up besar realistis tulisan jelas, bungkus tiduran rapi klip merah, label atas depan persis PDF.
 - Close up depan kamera depan dekat; close up atas kamera tepat di atas permukaan bungkus paling atas.
 - Jangan crop kecil, jangan penjepit/sendok/capit, jangan anomali, cek sebelum kirim.
+
+## Aturan ketat pengerjaan otomatis
+- TIDAK BOLEH ada anomali cacat sama sekali.
+- Cek satu per satu semua kotak sebelum kirim: kotak kosong harus benar-benar kosong, kotak terisi hanya isi labelnya, tidak ada isi nyasar ke kotak lain.
+- Cek label, harga, /bungkus, posisi label, bungkus tiduran, isi sama foto, tidak ada penjepit/sendok/capit/benda lain.
+- Kalau ada satu saja anomali cacat, hasil DITOLAK, perbaiki ulang, jangan dikirim, jangan bilang sudah benar.
