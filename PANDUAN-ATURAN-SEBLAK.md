@@ -30,3 +30,9 @@ Aturan ini wajib dipakai setiap perintah aset seblak selanjutnya, agar tidak sal
 - Close up depan: kamera depan dekat, kotak dan label terlihat.
 - Close up atas: kamera tepat di atas melihat ke bawah, permukaan bungkus klip plastik paling atas tiduran datar, garis klip merah kelihatan, label di sisi depan bawah.
 - Close up harus sesuai contoh close up keong, tidak berubah dari raknya.
+
+## Cara kerja wajib
+- Baca panduan GitHub ini dulu sebelum setiap perintah seblak.
+- Tambahkan satu kotak dulu, jangan banyak sekaligus.
+- Cek hasil sebelum dikirim: bungkus tiduran, klip merah kelihatan, tidak melebihi kotak, label/harga tidak berubah, mentah sesuai foto.
+- Kalau salah, jangan dikirim sebagai hasil benar.
