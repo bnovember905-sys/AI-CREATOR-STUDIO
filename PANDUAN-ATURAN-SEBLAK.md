@@ -38,3 +38,14 @@ Aturan ini wajib dipakai setiap perintah aset seblak selanjutnya, agar tidak sal
 - Kalau salah, jangan dikirim sebagai hasil benar.
 - Kalau Mrs jinyi menunjukkan gambar rak, close up harus di rak itu, bukan kotak sendiri. Kalau menunjukkan kotak sendiri, close up kotak itu. Ikuti gambar yang ditunjuk.
 - Label harus persis PDF label menu baru, termasuk tulisan /bungkus untuk menu yang ada /bungkus di PDF, nama dan harga dicek satu per satu sebelum dikirim.
+
+## Aturan otomatis
+Setiap perintah seblak, otomatis tanpa ditanya lagi:
+1. Baca panduan GitHub ini dulu.
+2. Satu kotak dulu, jangan sekaligus.
+3. Label persis PDF termasuk /bungkus, posisi label di atas depan tengah kotak, isi terlihat di bawah label.
+4. Mentah sesuai foto referensi, bukan matang, bukan dibesarkan.
+5. Klip plastik 15x10 tiduran datar rapi sejajar ditumpuk ke atas, klip merah kelihatan, bukan berdiri, bukan berantakan.
+6. Realistis seperti foto HP, close up besar tulisan jelas.
+7. Close up depan kamera depan dekat; close up atas kamera tepat di atas permukaan bungkus paling atas. Ikuti gambar yang ditunjuk Mrs jinyi: ditunjuk rak maka di rak, ditunjuk kotak maka kotak itu.
+8. Cek hasil sebelum kirim. Kalau salah, perbaiki dulu, jangan kirim sebagai hasil benar.
