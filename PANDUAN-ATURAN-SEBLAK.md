@@ -69,3 +69,4 @@ Setiap perintah seblak, otomatis tanpa ditanya lagi:
 - Ukuran kotak tetap: lebar 15 cm, dalam 20 cm, tinggi 15 cm, sama semua kotak seperti kotak Telur Ayam. Rak kosong harus sesuai ukuran ini, tidak boleh lebih sempit/pendek.
 - Kotak Pilus Cikur dikunci Mrs jinyi 2026-12-16 sebagai patokan: pilus putih bungkus cetakan hijau tiduran rapi penuh, label persis PDF atas depan tengah, kotak 15x20x15. File kunci workspace/pansa-ep001/kotak-pilus-cikur-kunci.webp, jangan diubah.
 - Rak kosong asli dikunci Mrs jinyi 2026-12-16 sebagai dasar tetap: file workspace/pansa-ep001/rak-kosong-asli-kunci.jpg, 30 kotak 5x6 label persis PDF, jangan digambar ulang/diubah, hanya isi satu kotak sesuai labelnya.
+- Close up Pilus Cikur dan rak Pilus Cikur dikunci akurat 2026-12-16: file workspace/pansa-ep001/closeup-pilus-cikur-kunci.webp dan workspace/pansa-ep001/rak-pilus-cikur-kunci.webp, jadi patokan pengerjaan otomatis ketat, jangan diubah.
