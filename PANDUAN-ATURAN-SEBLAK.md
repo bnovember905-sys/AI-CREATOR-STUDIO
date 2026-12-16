@@ -36,3 +36,4 @@ Aturan ini wajib dipakai setiap perintah aset seblak selanjutnya, agar tidak sal
 - Tambahkan satu kotak dulu, jangan banyak sekaligus.
 - Cek hasil sebelum dikirim: bungkus tiduran, klip merah kelihatan, tidak melebihi kotak, label/harga tidak berubah, mentah sesuai foto.
 - Kalau salah, jangan dikirim sebagai hasil benar.
+- Kalau Mrs jinyi menunjukkan gambar rak, close up harus di rak itu, bukan kotak sendiri. Kalau menunjukkan kotak sendiri, close up kotak itu. Ikuti gambar yang ditunjuk.
