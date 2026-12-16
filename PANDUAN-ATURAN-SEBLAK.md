@@ -50,3 +50,9 @@ Setiap perintah seblak, otomatis tanpa ditanya lagi:
 7. Close up depan kamera depan dekat; close up atas kamera tepat di atas permukaan bungkus paling atas. Ikuti gambar yang ditunjuk Mrs jinyi: ditunjuk rak maka di rak, ditunjuk kotak maka kotak itu.
 8. Cek hasil sebelum kirim. Kalau salah, perbaiki dulu, jangan kirim sebagai hasil benar.
 - Aturan tetap: jangan ada anomali. Cek isi setiap bungkus, tidak boleh ada topping lain tercampur, bentuk tidak berubah, label tidak berubah, kotak tidak berubah. Kalau ada anomali, perbaiki dulu sebelum kirim.
+
+## Aturan close up otomatis
+- Otomatis mengikuti gambar yang ditunjuk Mrs jinyi: ditunjuk rak, close up di rak itu; ditunjuk kotak, close up kotak itu.
+- Close up besar realistis tulisan jelas, bungkus tiduran rapi klip merah, label atas depan persis PDF.
+- Close up depan kamera depan dekat; close up atas kamera tepat di atas permukaan bungkus paling atas.
+- Jangan crop kecil, jangan penjepit/sendok/capit, jangan anomali, cek sebelum kirim.
