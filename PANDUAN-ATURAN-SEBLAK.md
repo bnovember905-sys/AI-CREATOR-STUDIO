@@ -62,3 +62,4 @@ Setiap perintah seblak, otomatis tanpa ditanya lagi:
 - Cek satu per satu semua kotak sebelum kirim: kotak kosong harus benar-benar kosong, kotak terisi hanya isi labelnya, tidak ada isi nyasar ke kotak lain.
 - Cek label, harga, /bungkus, posisi label, bungkus tiduran, isi sama foto, tidak ada penjepit/sendok/capit/benda lain.
 - Kalau ada satu saja anomali cacat, hasil DITOLAK, perbaiki ulang, jangan dikirim, jangan bilang sudah benar.
+- Pengerjaan ketat otomatis: close up patokan gambar Kerupuk Keong di rak yang ditunjuk Mrs jinyi, besar realistis, label atas depan, bungkus tiduran rapi, isi sama foto, kotak sebelah sesuai rak, tidak anomali cacat.
