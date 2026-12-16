@@ -49,3 +49,4 @@ Setiap perintah seblak, otomatis tanpa ditanya lagi:
 6. Realistis seperti foto HP, close up besar tulisan jelas.
 7. Close up depan kamera depan dekat; close up atas kamera tepat di atas permukaan bungkus paling atas. Ikuti gambar yang ditunjuk Mrs jinyi: ditunjuk rak maka di rak, ditunjuk kotak maka kotak itu.
 8. Cek hasil sebelum kirim. Kalau salah, perbaiki dulu, jangan kirim sebagai hasil benar.
+- Aturan tetap: jangan ada anomali. Cek isi setiap bungkus, tidak boleh ada topping lain tercampur, bentuk tidak berubah, label tidak berubah, kotak tidak berubah. Kalau ada anomali, perbaiki dulu sebelum kirim.
