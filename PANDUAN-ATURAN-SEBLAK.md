@@ -1,0 +1,32 @@
+# Panduan Aturan Seblak PANSA Episode 001
+
+Aturan ini wajib dipakai setiap perintah aset seblak selanjutnya, agar tidak salah lagi seperti kerupuk keong.
+
+## Rak dan label
+- Pakai rak kosong label baru 30 menu sebagai dasar.
+- Rak, kotak, dan tulisan label tidak diubah.
+- Isi hanya kotak sesuai labelnya, sampai penuh.
+- Kotak lain yang belum diisi tetap kosong.
+
+## Mentahan
+- Topping harus mentah kering sesuai bentuk dan warna foto referensi Mrs jinyi.
+- Bukan matang, bukan mengembang, bukan dibesarkan.
+- Contoh Kerupuk Tersanjung mentah: kecil, tipis, padat, bunga bintang putih bintik warna-warni merah/hijau/oren/kuning.
+- Contoh Kerupuk Keong mentah: kecil spiral kerucut warna-warni.
+- Pilus Cikur: pilus putih dalam bungkus plastik cetakan hijau, bukan pilus hijau, bukan lepas.
+
+## Kemasan
+- Pakai klip plastik bening 15x10.
+- Bungkus tiduran datar, ditumpuk ke atas rapi sejajar.
+- Garis klip merah harus kelihatan.
+- Bukan berdiri, bukan lepas tanpa bungkus, bukan berantakan.
+
+## Tampilan
+- Realistis seperti foto HP asli, patokan kerupuk keong dan telur ayam.
+- Cahaya alami, pantulan plastik dan kaca wajar.
+- Label nama dan harga harus jelas dan benar.
+
+## Close up
+- Close up depan: kamera depan dekat, kotak dan label terlihat.
+- Close up atas: kamera tepat di atas melihat ke bawah, permukaan bungkus klip plastik paling atas tiduran datar, garis klip merah kelihatan, label di sisi depan bawah.
+- Close up harus sesuai contoh close up keong, tidak berubah dari raknya.
