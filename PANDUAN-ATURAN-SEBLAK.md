@@ -95,7 +95,7 @@ Petunjuk ini berlaku untuk semua 30 menu label topping, bukan cuma Kerupuk Keong
 4. Isi kotak harus jelas terlihat DIBUNGKUS klip plastik bening berlapis, bukan topping lepas; tepi plastik dan pemisah antar bungkus kelihatan, penuh rapih sejajar, tidak melebihi bibir atas kotak.
 5. Cek posisi label sebelum kirim: satu label persis PDF (referensi/label-menu-baru.pdf) di atas depan tengah kotak, rata tepat di bawah bibir atas, lurus di tengah, isi terlihat di bawah label. Label turun ke tengah kotak berarti salah, perbaiki dulu.
 6. Kunci hanya setelah Nia bilang kunci. Jangan bilang dikunci sebelum Nia menyetujui secara eksplisit.
-7. Setelah dikunci, masukkan kotak terkunci ke rak kosong asli terkunci hanya di labelnya, kotak lain tetap kosong, dan tampilan kotak di rak harus sesuai kotak terkunci itu: label besar persis PDF di atas depan tengah dan bungkus berlapis jelas terlihat, bukan label kecil atau bungkus kecil-kecil.
+7. Setelah dikunci, masukkan kotak terkunci ke rak kosong asli hanya di labelnya, kotak lain tetap kosong, dan hasilnya harus sesuai rak asli: rak tidak digambar ulang, ukuran kotak dan ukuran label sama seperti label lain di rak asli, ejaan dan harga persis, bungkus berlapis jelas terlihat dibungkus. Jangan membesarkan label atau kotak.
 8. Petunjuk ini wajib dimasukkan ke GitHub beserta fotonya, bukan teks saja.
 
 Foto kotak Kerupuk Keong terkunci (bungkus tidur atas bawah sama, label atas depan tengah):
