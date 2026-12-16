@@ -83,3 +83,4 @@ Setiap perintah seblak, otomatis tanpa ditanya lagi:
 9. Masukkan kotak terkunci ke rak terkunci hanya di labelnya, kotak lain kosong.
 10. Cek rak hitung 30, label per baris, lebar sama, isi tidak nyasar.
 11. Close up sesuai yang ditunjuk, cek, kunci close up dan rak, masukkan ke aturan tetap. Finish, lanjut satu-satu.
+- Kotak Kerupuk Tersanjung dikunci Mrs jinyi 2026-12-16: mentah kecil tipis padat bunga bintang putih bintik warna-warni, file workspace/pansa-ep001/kotak-tersanjung-kunci.webp, patokan jangan dibesarkan/diubah.
