@@ -70,3 +70,16 @@ Setiap perintah seblak, otomatis tanpa ditanya lagi:
 - Kotak Pilus Cikur dikunci Mrs jinyi 2026-12-16 sebagai patokan: pilus putih bungkus cetakan hijau tiduran rapi penuh, label persis PDF atas depan tengah, kotak 15x20x15. File kunci workspace/pansa-ep001/kotak-pilus-cikur-kunci.webp, jangan diubah.
 - Rak kosong asli dikunci Mrs jinyi 2026-12-16 sebagai dasar tetap: file workspace/pansa-ep001/rak-kosong-asli-kunci.jpg, 30 kotak 5x6 label persis PDF, jangan digambar ulang/diubah, hanya isi satu kotak sesuai labelnya.
 - Close up Pilus Cikur dan rak Pilus Cikur dikunci akurat 2026-12-16: file workspace/pansa-ep001/closeup-pilus-cikur-kunci.webp dan workspace/pansa-ep001/rak-pilus-cikur-kunci.webp, jadi patokan pengerjaan otomatis ketat, jangan diubah.
+
+## Langkah pengerjaan otomatis ketat tanpa anomali
+1. Siapkan rak kosong asli terkunci 30 kotak 5x6, jangan digambar ulang.
+2. Siapkan satu kotak kaca kosong 15x20x15 cm.
+3. Siapkan klip plastik 15x10, garis klip merah tipis di tepi atas.
+4. Foto acuan topping harus sesuai foto, mentah kering kecil tipis keras padat warna kusam, bukan matang mengembang/empuk/berbeda. Tersanjung bunga bintang putih bintik warna-warni; Bibir iris oval putih tepi warna-warni; Rafael jaring putih kusam; Mawar jaring warna-warni; Oren bulat tipis oren; Makaroni kecil kuning kusam; Keong spiral kerucut warna-warni; Pilus Cikur putih dalam bungkus cetakan hijau bukan lepas.
+5. Bungkus topping pakai klip plastik, cek satu bungkus sama foto.
+6. Masukkan ke kotak tiduran datar ditumpuk rapi sampai penuh, bukan berdiri/berantakan.
+7. Beri satu label persis PDF atas depan tengah, cek nama harga /bungkus.
+8. Cek kotak satu-satu, anomali perbaiki dulu jangan kirim sebagai benar, lalu kunci kotak.
+9. Masukkan kotak terkunci ke rak terkunci hanya di labelnya, kotak lain kosong.
+10. Cek rak hitung 30, label per baris, lebar sama, isi tidak nyasar.
+11. Close up sesuai yang ditunjuk, cek, kunci close up dan rak, masukkan ke aturan tetap. Finish, lanjut satu-satu.
