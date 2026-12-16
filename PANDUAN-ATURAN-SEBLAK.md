@@ -37,7 +37,7 @@ Aturan ini wajib dipakai setiap perintah aset seblak selanjutnya, agar tidak sal
 - Cek hasil sebelum dikirim: bungkus tiduran, klip merah kelihatan, tidak melebihi kotak, label/harga tidak berubah, mentah sesuai foto.
 - Kalau salah, jangan dikirim sebagai hasil benar.
 - Kalau Mrs jinyi menunjukkan gambar rak, close up harus di rak itu, bukan kotak sendiri. Kalau menunjukkan kotak sendiri, close up kotak itu. Ikuti gambar yang ditunjuk.
-- Label harus persis PDF label menu baru, termasuk tulisan /bungkus untuk menu yang ada /bungkus di PDF, nama dan harga dicek satu per satu sebelum dikirim.
+- Label harus persis PDF label menu baru ([referensi/label-menu-baru.pdf](referensi/label-menu-baru.pdf)), termasuk tulisan /bungkus untuk menu yang ada /bungkus di PDF, nama dan harga dicek satu per satu sebelum dikirim.
 
 ## Aturan otomatis
 Setiap perintah seblak, otomatis tanpa ditanya lagi:
@@ -60,7 +60,7 @@ Setiap perintah seblak, otomatis tanpa ditanya lagi:
 ## Aturan ketat pengerjaan otomatis
 - TIDAK BOLEH ada anomali cacat sama sekali.
 - Cek satu per satu semua kotak sebelum kirim: kotak kosong harus benar-benar kosong, kotak terisi hanya isi labelnya, tidak ada isi nyasar ke kotak lain.
-- Cek label, harga, /bungkus, posisi label, bungkus tiduran, isi sama foto, tidak ada penjepit/sendok/capit/benda lain.
+- Cek label, harga, /bungkus, posisi label, bungkus tiduran, isi sama foto, tidak ada penjepit/sendok/capit/benda lain. Sebelum kirim/kunci, cek berdampingan dengan rak asli: label di atas depan tengah, rata seimbang dan tidak miring; ukuran label dan jaraknya dari bibir atas sama seperti rak asli; tulisan persis PDF, hitam dan tegak; garis putus-putus tidak ikut; keong kecil sesuai satu bungkus.
 - Kalau ada satu saja anomali cacat, hasil DITOLAK, perbaiki ulang, jangan dikirim, jangan bilang sudah benar.
 - Pengerjaan ketat otomatis: close up patokan gambar Kerupuk Keong di rak yang ditunjuk Mrs jinyi, besar realistis, label atas depan, bungkus tiduran rapi, isi sama foto, kotak sebelah sesuai rak, tidak anomali cacat.
 - Gabungan pengerjaan otomatis ketat: pakai rak kosong asli sebagai dasar, jangan gambar ulang rak/kotak/label, hanya isi kotak sesuai labelnya. Close up harus sama persis rak kosong aslinya, posisi kotak, kotak atas/bawah/kiri/kanan sesuai rak asli.
@@ -78,8 +78,8 @@ Setiap perintah seblak, otomatis tanpa ditanya lagi:
 4. Foto acuan topping harus sesuai foto, mentah kering kecil tipis keras padat warna kusam, bukan matang mengembang/empuk/berbeda. Tersanjung bunga bintang putih bintik warna-warni; Bibir iris oval putih tepi warna-warni; Rafael jaring putih kusam; Mawar jaring warna-warni; Oren bulat tipis oren; Makaroni kecil kuning kusam; Keong spiral kerucut warna-warni; Pilus Cikur putih dalam bungkus cetakan hijau bukan lepas.
 5. Bungkus topping pakai klip plastik, cek satu bungkus sama foto.
 6. Masukkan ke kotak tiduran datar ditumpuk rapi sampai penuh, bukan berdiri/berantakan.
-7. Beri satu label persis PDF atas depan tengah, cek nama harga /bungkus.
-8. Cek kotak satu-satu, anomali perbaiki dulu jangan kirim sebagai benar, lalu kunci kotak.
+7. Beri satu label persis PDF label menu ([referensi/label-menu-baru.pdf](referensi/label-menu-baru.pdf)): tempel label di atas depan kotak akrilik, di tengah lebar kotak, seperti label di foto rak asli, dengan isi terlihat di bawahnya. Ukuran label 90x45mm; gunting garis putus-putus tidak ikut menempel. Cek nama, harga, dan /bungkus.
+8. Cek kotak satu-satu, anomali perbaiki dulu jangan kirim sebagai benar, lalu kunci kotak. Sebelum kirim/kunci, cek berdampingan dengan rak asli: label di atas depan tengah, rata seimbang dan tidak miring; ukuran label dan jaraknya dari bibir atas sama seperti rak asli; tulisan persis PDF, hitam dan tegak; garis putus-putus tidak ikut; keong kecil sesuai satu bungkus.
 9. Masukkan kotak terkunci ke rak terkunci hanya di labelnya, kotak lain kosong.
 10. Cek rak hitung 30, label per baris, lebar sama, isi tidak nyasar.
 11. Close up sesuai yang ditunjuk, cek, kunci close up dan rak, masukkan ke aturan tetap. Finish, lanjut satu-satu.
