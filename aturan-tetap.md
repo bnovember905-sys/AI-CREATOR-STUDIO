@@ -568,3 +568,8 @@ diterapkan bahasa framing-nya, hasil akhir tetap drama.
       dihilangkan dulu atas permintaan user; jangan menganggap ketiganya
       dihapus permanen dari master lokasi tanpa perintah user berikutnya.
     Posisi master tidak berubah, hanya kamera yang boleh berubah.
+
+## Aturan sheet dan posisi terkunci (2026-12-17)
+
+61. Pertahankan sheet dan posisi terkunci persis. Dilarang generate bebas yang mengubah wajah, rambut, badan, outfit, aksesoris, mangkok hitam polos, referensi tripod, tatapan, HP pink, posisi Salsa di tengah halaman depan, dan arah jalan masuk. Cek satu-satu sebelum ditunjukkan; jika ada yang berubah atau cacat, perbaiki dulu — jangan dikunci dan jangan lanjut ke video.
+
